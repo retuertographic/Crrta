@@ -488,6 +488,11 @@ PENDIENTE = {
     "registro": {"es": "Registro Mercantil", "en": "Commercial Register"},
 }
 
+# Lo que la LSSICE exige sí o sí. «registro» no entra: solo lo tienen las
+# sociedades, y el titular es una persona física, así que vacío es lo
+# correcto y el bloque que lo menciona no se publica (solo_si: registro).
+OBLIGATORIOS = ("nombre", "nif")
+
 ENLACE = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
 
 
@@ -1369,7 +1374,7 @@ def build() -> int:
     write_robots()
     tools = ", ".join(n for n, on in (("GA4", ga4), ("Hotjar", hotjar)) if on) or "ninguna"
     print(f"OK: {len(written)} páginas en {len(LANGUAGES)} idiomas · medición: {tools}")
-    faltan = [k for k in PENDIENTE if not (titular.get(k) or "").strip()]
+    faltan = [k for k in OBLIGATORIOS if not (titular.get(k) or "").strip()]
     if faltan:
         print("  AVISO: los textos legales salen con huecos sin rellenar en "
               "src/legal.json → " + ", ".join(faltan), file=sys.stderr)

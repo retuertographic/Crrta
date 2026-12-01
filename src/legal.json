@@ -16,8 +16,8 @@
     "idioma de la página: ~cookies.html"
   ],
   "titular": {
-    "nombre": "",
-    "nif": "",
+    "nombre": "Edgar Galindo Álvarez",
+    "nif": "79357535Z",
     "registro": "",
     "nombre_comercial": "La Carreta del Carretón",
     "domicilio": "C. el Carretón, 4-7, 38550 Arafo, Santa Cruz de Tenerife",
@@ -26,7 +26,7 @@
     "telefono": "922 51 50 66",
     "web": "lacarretadelcarreton.com"
   },
-  "actualizado": "2026-10-15",
+  "actualizado": "2026-12-01",
   "documentos": {
     "aviso-legal": [
       {
@@ -36,8 +36,8 @@
       },
       {
         "t": "p",
-        "es": "La empresa titular del presente dominio web [[web]] es [[nombre]], con número de CIF [[nif]], con domicilio a estos efectos en [[domicilio]], en adelante «el titular». Opera el restaurante La Carreta del Carretón.",
-        "en": "The owner of this web domain [[web]] is [[nombre]], tax identification number [[nif]], with address for these purposes at [[domicilio]], hereinafter «the owner». It operates the restaurant La Carreta del Carretón."
+        "es": "El titular del presente dominio web [[web]] es [[nombre]], con NIF [[nif]] y domicilio a estos efectos en [[domicilio]], en adelante «el titular». Opera el restaurante La Carreta del Carretón.",
+        "en": "The owner of this web domain [[web]] is [[nombre]], tax identification number (NIF) [[nif]], with address for these purposes at [[domicilio]], hereinafter «the owner». It operates the restaurant La Carreta del Carretón."
       },
       {
         "t": "p",
@@ -87,8 +87,8 @@
       },
       {
         "t": "p",
-        "es": "Además, el uso de este sitio web estará regido por todos los avisos, normas e instrucciones que la empresa comunique a los usuarios, los cuales pueden modificar, completar o reemplazar este aviso legal.",
-        "en": "In addition, use of this website is governed by all notices, rules and instructions communicated by the company to users, which may amend, supplement or replace this legal notice."
+        "es": "Además, el uso de este sitio web estará regido por todos los avisos, normas e instrucciones que el titular comunique a los usuarios, los cuales pueden modificar, completar o reemplazar este aviso legal.",
+        "en": "In addition, use of this website is governed by all notices, rules and instructions communicated by the owner to users, which may amend, supplement or replace this legal notice."
       },
       {
         "t": "p",
@@ -241,8 +241,8 @@
       },
       {
         "t": "p",
-        "es": "El titular del presente sitio web y responsable del tratamiento de los datos personales es [[nombre]], con domicilio social en [[domicilio]], C.I.F. [[nif]], y correo electrónico de contacto en materia de protección de datos [mailto:[[email_privacidad]]]([[email_privacidad]]).",
-        "en": "The owner of this website and controller of the personal data is [[nombre]], with registered address at [[domicilio]], tax ID [[nif]], and contact e-mail for data protection matters [mailto:[[email_privacidad]]]([[email_privacidad]])."
+        "es": "El titular del presente sitio web y responsable del tratamiento de los datos personales es [[nombre]], con NIF [[nif]] y domicilio en [[domicilio]], y correo electrónico de contacto en materia de protección de datos [mailto:[[email_privacidad]]]([[email_privacidad]]).",
+        "en": "The owner of this website and controller of the personal data is [[nombre]], tax identification number (NIF) [[nif]], with address at [[domicilio]], and contact e-mail for data protection matters [mailto:[[email_privacidad]]]([[email_privacidad]])."
       },
       {
         "t": "h2",
