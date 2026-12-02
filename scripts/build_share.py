@@ -40,6 +40,17 @@ CALIDAD = 82
 LOGO = REPO / "img" / "logo-square.jpg"
 
 
+def encaja(im: Image.Image) -> Image.Image:
+    """Mete la imagen entera en 1200x630, con fondo a los lados."""
+    escala = min(ANCHO / im.width, ALTO / im.height)
+    pequena = im.resize((round(im.width * escala), round(im.height * escala)),
+                        Image.LANCZOS)
+    lienzo = Image.new("RGB", (ANCHO, ALTO), FONDO)
+    lienzo.paste(pequena, ((ANCHO - pequena.width) // 2,
+                           (ALTO - pequena.height) // 2))
+    return lienzo
+
+
 def recorta(im: Image.Image) -> Image.Image:
     """Recorta al centro hasta 1200x630 sin deformar."""
     objetivo = ANCHO / ALTO
@@ -64,6 +75,12 @@ def guarda(im: Image.Image, destino: Path) -> None:
 # Fotos que no declara ninguna página pero que sí se enlazan desde los datos
 # estructurados. Sin esto, la limpieza del final se las llevaría.
 EXTRAS = {"img/guachin-baile.webp"}   # las fichas Event de Guachin Salsa
+
+# Lo que no se puede recortar. Un cartel lleva texto: cortarlo a 1,91:1 se
+# come el titular y la mitad de la información. Estas se encajan enteras
+# sobre el fondo de la marca, con bandas a los lados.
+CONTENER = {"img/navidad/cartel-2026.webp"}
+FONDO = (43, 38, 33)                  # var(--ink), #2B2621
 
 
 def fuentes() -> set[str]:
@@ -100,7 +117,8 @@ def main() -> int:
             print(f"  AVISO: no existe {rel}", file=sys.stderr)
             continue
         destino = SALIDA / (Path(rel).stem + ".jpg")
-        guarda(recorta(Image.open(origen)), destino)
+        ajuste = encaja if rel in CONTENER else recorta
+        guarda(ajuste(Image.open(origen)), destino)
         hechas.append(destino.name)
 
     # Lo que sobra de fotos retiradas: se borra, que si no se queda ahí.

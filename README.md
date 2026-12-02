@@ -285,6 +285,29 @@ busca, y así están en el código fuente de la página.
 4. Ejecuta el build. Si falta alguna clave, el script avisa por stderr y
    usa el español mientras tanto — no rompe la página.
 
+## Encargos de Navidad
+
+`src/navidad.json`. Sale en dos sitios:
+
+- **Una sección en la portada**, justo debajo del hero. Va arriba del todo
+  a propósito: tiene fecha de caducidad y no puede esperar a que alguien
+  baje hasta el final. Lleva el cartel, la lista de platos y los botones
+  de WhatsApp y teléfono.
+- **Una entrada de novedades**, que vive en `novedades-data.json` como
+  cualquier otra y **se queda para siempre**: es una noticia con su fecha.
+
+La sección se publica hasta el día `hasta` (incluido) y desaparece al
+siguiente, igual que la de fuera de carta: lo hace el rebuild diario, y el
+navegador la retira también por su cuenta (`data-hasta`) si ese rebuild
+llegara tarde. Para quitarla antes, vacía `platos`.
+
+El cartel **se abre a pantalla completa** en el mismo visor que la galería:
+es un enlace al archivo de imagen, así que si fallara el JavaScript el
+enlace sigue llevando a la imagen entera. Y como lleva texto, su imagen de
+compartir no se recorta a 1200x630 sino que se encaja entera sobre el
+fondo de la marca; eso lo decide `CONTENER` en `scripts/build_share.py`.
+
+
 ## Fuera de carta
 
 Los platos que no están en la carta de siempre viven en
@@ -661,7 +684,8 @@ Los bloques de `cuerpo` llevan `t` y el texto en los dos idiomas:
 - `destacado` — un párrafo con barra dorada, para la frase que se quiere
   que se lea aunque se lea en diagonal.
 
-Dentro del texto se pueden poner enlaces con `[texto](url)`. Si la url
+Dentro del texto se pueden poner enlaces con `[texto](url)` y negrita con
+`**así**` (sin saltos de línea dentro). Si la url
 empieza por `~` es interna y se resuelve al idioma de la página:
 `[la carta](~index.html#carta)` lleva a `/index.html#carta` en español y a
 `/en/index.html#carta` en inglés.

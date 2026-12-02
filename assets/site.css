@@ -435,6 +435,69 @@
   }
 
   /* ---------- FUERA DE CARTA ---------- */
+  /* ---------- ENCARGOS DE NAVIDAD ----------
+     Fondo oscuro a propósito: va pegada al hero y así se lee como un
+     aviso, no como una sección más de la portada. */
+  .navidad{background:var(--ink);color:var(--cream);padding:96px 0;}
+  .nav-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;}
+  .navidad .eyebrow{color:var(--gold-light);}
+  .navidad .section-title span{color:var(--cream);}
+  .navidad .section-title .accent{color:var(--gold-light);}
+  .nav-intro{color:rgba(255,255,255,.78);line-height:1.8;margin-bottom:18px;}
+  .nav-cuando{
+    display:inline-block;border:1px solid var(--gold);border-radius:999px;
+    padding:9px 20px;color:var(--gold-light);font-weight:600;font-size:.86rem;
+    margin-bottom:26px;
+  }
+  .nav-platos-t{
+    font-family:'Playfair Display','Playfair Display reserva',serif;
+    font-size:1.05rem;color:var(--cream);margin:0 0 12px;
+  }
+  .nav-platos{
+    list-style:none;padding:0;margin:0 0 20px;
+    display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;
+  }
+  .nav-platos li{
+    color:rgba(255,255,255,.86);font-size:.92rem;padding-left:16px;position:relative;
+  }
+  .nav-platos li::before{
+    content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;
+    border-radius:50%;background:var(--gold);
+  }
+  .nav-aviso{color:rgba(255,255,255,.62);font-size:.86rem;line-height:1.7;margin:0 0 24px;}
+  .nav-ctas{display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
+  .navidad .btn.outline{color:var(--gold-light);border-color:var(--gold);}
+  .navidad .btn.outline:hover{background:var(--gold);color:var(--ink);}
+  /* Subrayado siempre: está dentro de una fila con botones, y solo el
+     color no basta para distinguirlo (WCAG 1.4.1). */
+  .nav-mas{
+    color:var(--gold-light);font-size:.86rem;font-weight:600;
+    text-decoration:underline;text-underline-offset:3px;padding:6px 0;
+  }
+  .nav-mas:hover{color:#fff;}
+  .nav-cartel a{
+    display:block;position:relative;border-radius:18px;overflow:hidden;
+    box-shadow:0 24px 60px rgba(0,0,0,.45);
+  }
+  .nav-cartel img{width:100%;height:auto;display:block;transition:transform .5s ease;}
+  .nav-cartel a:hover img{transform:scale(1.03);}
+  .nav-lupa{
+    position:absolute;right:14px;bottom:14px;width:40px;height:40px;
+    display:flex;align-items:center;justify-content:center;border-radius:50%;
+    background:rgba(26,23,19,.72);color:var(--cream);
+  }
+  .nav-cartel a:focus-visible{outline:3px solid var(--gold-light);outline-offset:3px;}
+  @media (max-width:900px){
+    .navidad{padding:72px 0;}
+    .nav-grid{grid-template-columns:1fr;gap:34px;}
+    /* El cartel primero en móvil: es lo que cuenta la oferta de un vistazo. */
+    .nav-cartel{order:-1;}
+  }
+  @media (max-width:520px){
+    .nav-platos{grid-template-columns:1fr;}
+    .nav-ctas .btn{width:100%;text-align:center;}
+  }
+
   .fuera{background:var(--cream);padding:110px 0;}
   .fdc-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start;}
   .fdc-intro{color:var(--text-soft);line-height:1.75;margin-bottom:26px;}

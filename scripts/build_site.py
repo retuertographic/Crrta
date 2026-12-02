@@ -494,6 +494,7 @@ PENDIENTE = {
 OBLIGATORIOS = ("nombre", "nif")
 
 ENLACE = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
+NEGRITA = re.compile(r"\*\*([^*\n]+)\*\*")
 
 
 def slug(text: str) -> str:
@@ -514,7 +515,7 @@ def legal_tokens(text: str, titular: dict, lang: str) -> str:
 
 
 def texto_inline(text: str) -> str:
-    """Escapa el texto y convierte [texto](enlace).
+    """Escapa el texto y convierte [texto](enlace) y **negrita**.
 
     Un enlace que empieza por ~ es interno y se resuelve al idioma de la
     página; si el texto empieza por «mailto:», el enlace es un correo. Lo
@@ -529,7 +530,9 @@ def texto_inline(text: str) -> str:
         fuera = ' target="_blank" rel="noopener"' if url.startswith("http") else ""
         return f'<a href="{url}"{fuera}>{etiqueta}</a>'
 
-    return ENLACE.sub(enlace, esc(text))
+    # La negrita va después del enlace para no romper una etiqueta que la
+    # lleve dentro. Sin saltos de línea: **solo dentro de un párrafo**.
+    return NEGRITA.sub(r"<strong>\1</strong>", ENLACE.sub(enlace, esc(text)))
 
 
 def legal_inline(text: str, titular: dict, lang: str) -> str:
@@ -736,6 +739,60 @@ def render_fuera_seccion(fdc: dict, i18n: dict, lang: str) -> str:
       </div>
       <div class="fdc-galeria" id="fdcGaleria">
         {render_fuera_galeria(fdc, lang)}
+      </div>
+    </div>
+  </div>
+</section>"""
+
+
+def navidad_vigente(nav: dict) -> bool:
+    """Si los encargos de Navidad siguen en pie hoy."""
+    hasta = nav.get("hasta")
+    return bool(nav.get("platos")) and bool(hasta) and date.today() <= date.fromisoformat(hasta)
+
+
+def render_navidad(nav: dict, i18n: dict, lang: str) -> str:
+    """La sección de encargos de Navidad, debajo del hero.
+
+    Va arriba del todo porque tiene fecha de caducidad: el 24 y el 31 no
+    esperan a que alguien baje hasta el final de la portada. Y por eso
+    mismo se quita sola pasado «hasta», con data-hasta como segunda red
+    por si el rebuild diario llegara tarde.
+
+    El cartel es un enlace al archivo, no una imagen suelta: así se abre
+    en el visor a pantalla completa y, si fallara el JavaScript, el enlace
+    sigue llevando a la imagen entera."""
+    if not navidad_vigente(nav):
+        return ""
+    c = nav["cartel"]
+    alt = esc(c["alt"].get(lang) or c["alt"]["es"])
+    platos = "".join(f'<li>{esc(x.get(lang) or x["es"])}</li>' for x in nav["platos"])
+    home = "{{HOME}}"
+    return f"""<!-- ================= ENCARGOS DE NAVIDAD ================= -->
+<section class="navidad" id="navidad" data-hasta="{esc(nav["hasta"])}">
+  <div class="wrap">
+    <div class="nav-grid">
+      <div class="nav-texto">
+        <span class="eyebrow">{esc(t(i18n, lang, "nav_eyebrow"))}</span>
+        <h2 class="section-title"><span>{esc(t(i18n, lang, "nav_title1"))}</span><span class="accent">{esc(t(i18n, lang, "nav_title2"))}</span></h2>
+        <p class="nav-intro">{esc(t(i18n, lang, "nav_intro"))}</p>
+        <p class="nav-cuando">{esc(t(i18n, lang, "nav_cuando"))}</p>
+        <h3 class="nav-platos-t">{esc(t(i18n, lang, "nav_platos_t"))}</h3>
+        <ul class="nav-platos">{platos}</ul>
+        <p class="nav-aviso">{esc(t(i18n, lang, "nav_aviso"))}</p>
+        <div class="nav-ctas">
+          <a class="btn" href="https://wa.me/34922515066" target="_blank" rel="noopener">{esc(t(i18n, lang, "nav_cta_wa"))}</a>
+          <a class="btn outline" href="tel:+34922515066">922 51 50 66</a>
+          <a class="nav-mas" href="{home}novedades/encargos-de-navidad.html">{esc(t(i18n, lang, "nav_cta_noti"))}</a>
+        </div>
+      </div>
+      <div class="nav-cartel" id="navidadCartel">
+        <a href="{{{{PREFIX}}}}{esc(c["src"])}" aria-label="{esc(t(i18n, lang, "nav_cartel_ver"))}">
+          <img src="{{{{PREFIX}}}}{esc(c["src"])}" alt="{alt}" width="{int(c["w"])}" height="{int(c["h"])}" loading="lazy">
+          <span class="nav-lupa" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          </span>
+        </a>
       </div>
     </div>
   </div>
@@ -1267,6 +1324,7 @@ def build() -> int:
     menus = json.loads((SRC / "menus.json").read_text(encoding="utf-8"))
     eventos = json.loads((SRC / "eventos.json").read_text(encoding="utf-8"))
     fdc = json.loads((SRC / "fuera-de-carta.json").read_text(encoding="utf-8"))
+    navidad = json.loads((SRC / "navidad.json").read_text(encoding="utf-8"))
     titular = legal["titular"]
     analytics_cfg = json.loads((SRC / "analytics.json").read_text(encoding="utf-8"))
     ga4 = (analytics_cfg.get("ga4_id") or "").strip()
@@ -1313,6 +1371,7 @@ def build() -> int:
         common["MENUS"] = render_menus(menus, i18n, lang)
         common["MENUS_PIE"] = esc(menus["pie"][lang])
         common["SALSA_FECHAS"] = render_salsa_fechas(eventos, i18n, lang)
+        common["NAVIDAD"] = render_navidad(navidad, i18n, lang)
         common["FUERA_CARTA"] = render_fuera_seccion(fdc, i18n, lang)
         common["FUERA_AVISO"] = render_fuera_aviso(fdc, i18n, lang)
         common["SCHEMA_EVENTOS"] = render_schema_eventos(eventos, i18n, lang)
@@ -1389,6 +1448,12 @@ def build() -> int:
         print(f"  · Guachin Salsa: solo queda {len(futuras)} fecha por delante ({futuras[0]})")
     else:
         print(f"  · Guachin Salsa: {len(futuras)} fechas por delante, la próxima el {min(futuras)}")
+    if navidad_vigente(navidad):
+        print(f"  · encargos de Navidad: sección publicada hasta el "
+              f"{navidad['hasta']} incluido")
+    elif navidad.get("platos"):
+        print(f"  · encargos de Navidad: nada publicado, la fecha "
+              f"({navidad.get('hasta')}) ya pasó")
     if fuera_vigente(fdc):
         print(f"  · fuera de carta: pestaña, sección y aviso publicados "
               f"hasta el {fdc['hasta']} incluido")

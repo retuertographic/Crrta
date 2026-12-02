@@ -150,7 +150,7 @@
       lightbox.classList.add('open');
       if (closeBtn) closeBtn.focus();
     };
-    document.querySelectorAll('#galleryGrid a, #fdcGaleria a').forEach(a => {
+    document.querySelectorAll('#galleryGrid a, #fdcGaleria a, #navidadCartel a').forEach(a => {
       a.addEventListener('click', e => { e.preventDefault(); abrir(a); });
     });
     const close = () => {
@@ -176,6 +176,16 @@
       });
     }, { threshold: 0.4 });
     fdcVideos.forEach(v => io.observe(v));
+  }
+
+  /* ---- Lo que caduca por fecha: la sección de Navidad y la de fuera de
+     carta. Lo quita el rebuild diario, pero si ese día fallara la web
+     estaría anunciando algo que ya pasó, así que el navegador las retira
+     igualmente. ---- */
+  const navSeccion = document.getElementById('navidad');
+  if (navSeccion && navSeccion.dataset.hasta) {
+    const finNav = new Date(navSeccion.dataset.hasta + 'T23:59:59Z').getTime();
+    if (Date.now() > finNav) navSeccion.remove();
   }
 
   /* ---- Fuera de carta: la sección también caduca ----

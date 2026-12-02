@@ -1,0 +1,42 @@
+{
+  "_comentario": [
+    "Los encargos de Navidad y Nochevieja. Salen en dos sitios: una sección",
+    "en la portada, justo debajo del hero, y una entrada de novedades (esa",
+    "vive en novedades-data.json como cualquier otra, y se queda para",
+    "siempre: es una noticia con su fecha).",
+    "",
+    "La sección se publica hasta «hasta» (ese día incluido) y desaparece al",
+    "día siguiente. Lo quita el rebuild diario, y el navegador la esconde",
+    "también por su cuenta pasada esa fecha, por si el rebuild llegara",
+    "tarde. Para retirarla antes de tiempo, vacía «platos».",
+    "",
+    "El cartel es obra del estudio, no una foto: por eso se abre a pantalla",
+    "completa en el visor, para que se pueda leer entero. Y por eso su",
+    "imagen de compartir no se recorta a 1200x630 sino que se encaja",
+    "entera sobre el fondo de la marca (ver scripts/build_share.py).",
+    "",
+    "Los platos van solo con nombre: no hay precio porque cada encargo se",
+    "presupuesta por teléfono según el peso y las personas."
+  ],
+  "hasta": "2026-12-31",
+  "cartel": {
+    "src": "img/navidad/cartel-2026.webp",
+    "w": 1080,
+    "h": 1350,
+    "alt": {
+      "es": "Cartel de los encargos de Navidad: una mesa de Nochebuena con una pata asada al centro y la lista de platos",
+      "en": "Christmas orders poster: a Christmas Eve table with a roast leg in the middle and the list of dishes"
+    }
+  },
+  "platos": [
+    { "es": "Paletas asadas", "en": "Roast pork shoulder" },
+    { "es": "Patas asadas al horno", "en": "Oven-roasted pork leg" },
+    { "es": "Pavo relleno", "en": "Stuffed turkey" },
+    { "es": "Codillos de cerdo", "en": "Pork knuckle" },
+    { "es": "Costillas BBQ", "en": "BBQ ribs" },
+    { "es": "Solomillos", "en": "Sirloin" },
+    { "es": "Tamales", "en": "Tamales" },
+    { "es": "Yuca con mojo", "en": "Cassava with mojo" },
+    { "es": "Arroz congrí", "en": "Congrí rice" }
+  ]
+}

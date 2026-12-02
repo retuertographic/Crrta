@@ -779,6 +779,96 @@
           "en": "To book, call us or send a WhatsApp to 922 51 50 66. After the 14th come Friday the 20th and Friday the 27th: they are in [the Guachin Salsa section](~index.html#guachin) and we announce them on [Instagram](https://www.instagram.com/lacarretadelcarretonarafo/) too."
         }
       ]
+    },
+    {
+      "slug": "encargos-de-navidad",
+      "date": "2026-12-02",
+      "image": "img/navidad/cartel-2026.webp",
+      "image_w": 1080,
+      "image_h": 1350,
+      "alt_es": "Cartel de los encargos de Navidad: una mesa de Nochebuena con una pata asada al centro y la lista de platos",
+      "alt_en": "Christmas orders poster: a Christmas Eve table with a roast leg in the middle and the list of dishes",
+      "title_es": "Esta Navidad cocinamos nosotros",
+      "title_en": "This Christmas, we do the cooking",
+      "excerpt_es": "Para el 24 y el 31, por encargo: paletas y patas asadas, pavo relleno, codillos, costillas, tamales y congrí. Tú pones la mesa y la gente.",
+      "excerpt_en": "For the 24th and the 31st, to order: roast shoulder and leg, stuffed turkey, knuckle, ribs, tamales and congrí. You bring the table and the people.",
+      "seo": {
+        "es": {
+          "title": "Encargos de Navidad y Nochevieja · La Carreta del Carretón, Arafo",
+          "description": "Paletas y patas asadas, pavo relleno, codillos, costillas BBQ, solomillos, tamales, yuca con mojo y arroz congrí para el 24 y el 31 de diciembre. Solo por encargo, en Arafo, Tenerife."
+        },
+        "en": {
+          "title": "Christmas and New Year's Eve orders · La Carreta del Carretón, Arafo",
+          "description": "Roast pork shoulder and leg, stuffed turkey, knuckle, BBQ ribs, sirloin, tamales, cassava with mojo and congrí rice for 24 and 31 December. To order only, in Arafo, Tenerife."
+        }
+      },
+      "cuerpo": [
+        {
+          "t": "p",
+          "es": "Hay mesas que se esperan todo el año, y las de Nochebuena y Nochevieja son de esas: los de siempre, la conversación de siempre y alguien preguntando si queda más.",
+          "en": "Some tables are worth waiting all year for, and Christmas Eve and New Year's Eve are two of them: the usual faces, the usual conversation and somebody asking whether there is any more."
+        },
+        {
+          "t": "p",
+          "es": "Lo que no apetece tanto es pasarse el día anterior en la cocina. Así que este año lo volvemos a hacer: tú pones la mesa y la gente, nosotros ponemos la comida.",
+          "en": "What is less appealing is spending the day before in the kitchen. So we are doing it again this year: you bring the table and the people, we bring the food."
+        },
+        {
+          "t": "h2",
+          "es": "Lo que se puede encargar",
+          "en": "What you can order"
+        },
+        {
+          "t": "ul",
+          "es": [
+            "Paletas asadas",
+            "Patas asadas al horno",
+            "Pavo relleno",
+            "Codillos de cerdo",
+            "Costillas BBQ",
+            "Solomillos",
+            "Tamales",
+            "Yuca con mojo",
+            "Arroz congrí"
+          ],
+          "en": [
+            "Roast pork shoulder",
+            "Oven-roasted pork leg",
+            "Stuffed turkey",
+            "Pork knuckle",
+            "BBQ ribs",
+            "Sirloin",
+            "Tamales",
+            "Cassava with mojo",
+            "Congrí rice"
+          ]
+        },
+        {
+          "t": "p",
+          "es": "Es para el 24 y el 31 de diciembre, y **solo por encargo**: esos días no hay carta, se cocina lo que esté pedido y nada más. Se lleva a casa listo para servir.",
+          "en": "It is for 24 and 31 December, and **to order only**: there is no menu on those days, we cook what has been ordered and nothing else. It goes home ready to serve."
+        },
+        {
+          "t": "destacado",
+          "es": "Cuanto antes nos lo digas, mejor. Una paleta o un pavo no se improvisan la víspera, y las dos fechas se llenan pronto.",
+          "en": "The sooner you tell us the better. A shoulder or a turkey cannot be improvised the night before, and both dates fill up early."
+        },
+        {
+          "t": "h2",
+          "es": "Cómo se pide",
+          "en": "How to order"
+        },
+        {
+          "t": "p",
+          "es": "Por teléfono o por [WhatsApp](https://wa.me/34922515066), al 922 51 50 66. Dinos qué quieres, para cuántos y para qué día, y te decimos precio y a qué hora pasar a recogerlo.",
+          "en": "By phone or on [WhatsApp](https://wa.me/34922515066), on +34 922 51 50 66. Tell us what you want, for how many and for which day, and we will tell you the price and when to come and pick it up."
+        },
+        {
+          "t": "p",
+          "es": "Estamos en C. el Carretón, 4-7, en Arafo. Si tienes dudas con las cantidades, pregúntanos: lo calculamos contigo.",
+          "en": "We are at C. el Carretón, 4-7, in Arafo. If you are unsure about quantities, just ask: we will work it out with you."
+        }
+      ]
     }
   ]
 }

@@ -247,7 +247,17 @@
     "fdc_aviso_p": "No está en la carta de siempre. Pregúntalo en sala o resérvate la mesa.",
     "fdc_aviso_ver": "Ver fuera de carta",
     "fdc_aviso_cerrar": "Cerrar aviso",
-    "aria_cerrar": "Cerrar"
+    "aria_cerrar": "Cerrar",
+    "nav_eyebrow": "Encargos de Navidad y Nochevieja",
+    "nav_title1": "Esta Navidad",
+    "nav_title2": "cocinamos nosotros",
+    "nav_intro": "Hay mesas que se esperan todo el año. Tú pon la gente y las ganas; de la comida nos ocupamos aquí.",
+    "nav_cuando": "Solo por encargo · 24 y 31 de diciembre",
+    "nav_platos_t": "Lo que se puede encargar",
+    "nav_aviso": "Se cocina solo lo que está pedido, así que cuanto antes nos lo digas, mejor: una paleta o un pavo no se improvisan la víspera.",
+    "nav_cta_wa": "Pedir por WhatsApp",
+    "nav_cta_noti": "Leer la noticia",
+    "nav_cartel_ver": "Ver el cartel a pantalla completa"
   },
   "en": {
     "nav_home": "Home",
@@ -497,6 +507,16 @@
     "fdc_aviso_p": "It's not on our regular menu. Ask for it when you visit, or book your table.",
     "fdc_aviso_ver": "See what's off the menu",
     "fdc_aviso_cerrar": "Close",
-    "aria_cerrar": "Close"
+    "aria_cerrar": "Close",
+    "nav_eyebrow": "Christmas and New Year's Eve orders",
+    "nav_title1": "This Christmas",
+    "nav_title2": "we do the cooking",
+    "nav_intro": "Some tables are worth waiting all year for. You bring the people and the appetite; the food is on us.",
+    "nav_cuando": "To order only · 24 and 31 December",
+    "nav_platos_t": "What you can order",
+    "nav_aviso": "We only cook what has been ordered, so the sooner you tell us the better: a shoulder or a turkey cannot be improvised the night before.",
+    "nav_cta_wa": "Order on WhatsApp",
+    "nav_cta_noti": "Read the news item",
+    "nav_cartel_ver": "View the poster full screen"
   }
 }
