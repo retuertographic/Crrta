@@ -869,6 +869,71 @@
           "en": "We are at C. el Carretón, 4-7, in Arafo. If you are unsure about quantities, just ask: we will work it out with you."
         }
       ]
+    },
+    {
+      "slug": "guachin-salsa-4-diciembre",
+      "date": "2026-12-03",
+      "image": "img/guachin-noche.webp",
+      "image_w": 1400,
+      "image_h": 1050,
+      "alt_es": "Noche de Guachin Salsa en La Carreta del Carretón, con el salón lleno",
+      "alt_en": "A Guachin Salsa night at La Carreta del Carretón, with a full room",
+      "title_es": "Guachin Salsa vuelve este viernes 4",
+      "title_en": "Guachin Salsa is back this Friday the 4th",
+      "excerpt_es": "Primera fecha de diciembre y es mañana. Avisamos en cuanto se cerró, así que queda un día para coger sitio.",
+      "excerpt_en": "The first December date, and it is tomorrow. We are telling you the moment it was confirmed, so there is a day left to get a place.",
+      "seo": {
+        "es": {
+          "title": "Guachin Salsa el viernes 4 de diciembre · La Carreta del Carretón",
+          "description": "Vuelve Guachin Salsa a La Carreta del Carretón, en Arafo: viernes 4 de diciembre. Reserva tu plaza por teléfono o WhatsApp antes de que se acaben."
+        },
+        "en": {
+          "title": "Guachin Salsa on Friday 4 December · La Carreta del Carretón",
+          "description": "Guachin Salsa returns to La Carreta del Carretón in Arafo on Friday 4 December. Book your place by phone or WhatsApp before they run out."
+        }
+      },
+      "cuerpo": [
+        {
+          "t": "p",
+          "es": "Noviembre se nos fue sin más fechas y diciembre arranca con una: **este viernes 4 hay Guachin Salsa** en La Carreta.",
+          "en": "November ran out of dates and December starts with one: **this Friday the 4th there is Guachin Salsa** at La Carreta."
+        },
+        {
+          "t": "p",
+          "es": "Lo contamos con un día de margen porque es el que tenemos: la fecha se ha cerrado ahora y preferimos decirlo tarde que no decirlo.",
+          "en": "We are telling you one day ahead because that is the margin we have: the date has only just been confirmed, and we would rather say it late than not at all."
+        },
+        {
+          "t": "h2",
+          "es": "Para quien no haya venido nunca",
+          "en": "If you have never been"
+        },
+        {
+          "t": "p",
+          "es": "Se cena, suena la música y se baila. No hace falta saber bailar ni venir en pareja: quien se quede en la mesa también tiene su sitio, y la cocina funciona como cualquier otro día.",
+          "en": "There is dinner, there is music and there is dancing. You do not need to know how to dance or to come as a couple: anyone who stays at the table has their place too, and the kitchen works as on any other day."
+        },
+        {
+          "t": "destacado",
+          "es": "El salón es el que es, y con un día de aviso las plazas vuelan. Si te apetece venir, llama hoy.",
+          "en": "The room is the size it is, and with a day's notice places go fast. If you fancy coming, call today."
+        },
+        {
+          "t": "h2",
+          "es": "Cómo reservar",
+          "en": "How to book"
+        },
+        {
+          "t": "p",
+          "es": "Por teléfono o por [WhatsApp](https://wa.me/34922515066), al 922 51 50 66. Las fechas que queden por delante salen siempre en [la sección de Guachin Salsa](~index.html#guachin) de la portada, y las contamos también en [Instagram](https://www.instagram.com/lacarretadelcarretonarafo/).",
+          "en": "By phone or on [WhatsApp](https://wa.me/34922515066), on +34 922 51 50 66. Any dates still ahead are always shown in [the Guachin Salsa section](~index.html#guachin) on the home page, and we announce them on [Instagram](https://www.instagram.com/lacarretadelcarretonarafo/) too."
+        },
+        {
+          "t": "p",
+          "es": "Y si lo que buscas es mesa para Nochebuena o Nochevieja, eso va por otro lado: lo contamos en [los encargos de Navidad](~novedades/encargos-de-navidad.html).",
+          "en": "And if what you are after is Christmas Eve or New Year's Eve, that is a different matter: we cover it in [the Christmas orders](~novedades/encargos-de-navidad.html)."
+        }
+      ]
     }
   ]
 }

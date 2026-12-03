@@ -3,13 +3,13 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://lacarretadelcarreton.com/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://lacarretadelcarreton.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lacarretadelcarreton.com/en/"/>
   </url>
   <url>
     <loc>https://lacarretadelcarreton.com/en/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://lacarretadelcarreton.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lacarretadelcarreton.com/en/"/>
   </url>
@@ -75,13 +75,13 @@
   </url>
   <url>
     <loc>https://lacarretadelcarreton.com/novedades.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://lacarretadelcarreton.com/novedades.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lacarretadelcarreton.com/en/novedades.html"/>
   </url>
   <url>
     <loc>https://lacarretadelcarreton.com/en/novedades.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://lacarretadelcarreton.com/novedades.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lacarretadelcarreton.com/en/novedades.html"/>
   </url>
@@ -216,5 +216,17 @@
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://lacarretadelcarreton.com/novedades/encargos-de-navidad.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lacarretadelcarreton.com/en/novedades/encargos-de-navidad.html"/>
+  </url>
+  <url>
+    <loc>https://lacarretadelcarreton.com/novedades/guachin-salsa-4-diciembre.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://lacarretadelcarreton.com/novedades/guachin-salsa-4-diciembre.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lacarretadelcarreton.com/en/novedades/guachin-salsa-4-diciembre.html"/>
+  </url>
+  <url>
+    <loc>https://lacarretadelcarreton.com/en/novedades/guachin-salsa-4-diciembre.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://lacarretadelcarreton.com/novedades/guachin-salsa-4-diciembre.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lacarretadelcarreton.com/en/novedades/guachin-salsa-4-diciembre.html"/>
   </url>
 </urlset>
